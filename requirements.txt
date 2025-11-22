@@ -1,0 +1,20 @@
+# --- PDF Extraction ---
+pdfplumber
+PyPDF2
+
+# --- Data Handling ---
+pandas
+openpyxl
+
+# --- LLM / API Calls ---
+requests
+
+# --- Utility ---
+python-dotenv
+
+# --- Streamlit Demo App ---
+streamlit
+
+# --- Optional (recommended for clean text processing) ---
+regex
+tqdm

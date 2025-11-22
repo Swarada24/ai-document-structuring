@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Data files
+data/uploaded_input.pdf
+output/*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment folders
+bin/
+Scripts/
+Lib/
+Include/
+
+# Backup files
+*.bak
+*.swp
+*.tmp
+
+# Python build
+build/
+dist/
+*.egg-info/
